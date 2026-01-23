@@ -1,0 +1,487 @@
+/* =========================================
+   STYLE.CSS - THE DESIGN LAB (INDEX)
+   VERSIÓN COMPLETA SIN RECORTES
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
+
+:root {
+    --bg-color: #FAF9F6;
+    --text-color: #1a1a1a;
+    --accent-color: #B28471;
+    --accent-blue: #4682B4;
+    --glass-bg: rgba(255, 255, 255, 0.75);
+    --border-light: rgba(0, 0, 0, 0.05);
+    --radius-lg: 35px;
+    --radius-md: 20px;
+    --transition-smooth: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- Estilos Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.4;
+    overflow-x: hidden;
+}
+
+/* --- Header Flotante (Efecto Cristal) --- */
+.main-header {
+    position: fixed;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    padding: 0 5%;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1200px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 20px 40px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 1.8rem;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+.nav-desktop {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-desktop a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.nav-desktop a:hover {
+    color: var(--accent-color);
+}
+
+.btn-header {
+    background: var(--text-color) !important;
+    color: #ffffff !important;
+    padding: 12px 25px !important;
+    border-radius: 50px;
+    font-weight: 600 !important;
+    transition: 0.4s !important;
+}
+
+.btn-header:hover {
+    transform: scale(1.05);
+    background: var(--accent-color) !important;
+}
+
+/* --- Hero Section Imponente --- */
+.hero-v2 {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    background: radial-gradient(circle at top right, #f4f1ee, var(--bg-color));
+    position: relative;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.badge {
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: var(--accent-color);
+    font-size: 0.8rem;
+    margin-bottom: 25px;
+    display: block;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3.5rem, 10vw, 8rem);
+    line-height: 0.85;
+    margin-bottom: 35px;
+    letter-spacing: -3px;
+}
+
+.hero-content h1 span {
+    font-style: italic;
+    color: var(--accent-color);
+    font-weight: 400;
+}
+
+.hero-content p {
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    max-width: 600px;
+    opacity: 0.8;
+    margin-bottom: 50px;
+}
+
+.hero-btns {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.btn-main {
+    padding: 25px 50px;
+    background: var(--text-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: var(--transition-smooth);
+}
+
+.btn-main:hover {
+    background: var(--accent-color);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(178, 132, 113, 0.3);
+}
+
+/* --- Sección Sobre Mí (Diseño Editorial) --- */
+.about-v2 {
+    padding: 150px 10%;
+    background-color: #f2f0ed;
+}
+
+.container-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.img-wrapper {
+    width: 100%;
+    height: 700px;
+    background: var(--text-color);
+    border-radius: var(--radius-lg);
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-premium);
+}
+
+.photo-overlay {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    font-weight: 900;
+    /* 0.5 es un 50% de opacidad. Súbelo a 0.7 si lo quieres más sólido aún */
+    color: rgba(255, 255, 255, 0.55) !important; 
+    pointer-events: none;
+    z-index: 10;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Sombra sutil para que resalte más */
+}
+.tag {
+    color: var(--accent-color);
+    font-weight: 800;
+    letter-spacing: 4px;
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.about-text-box h2 {
+    font-family: 'Playfair Display';
+    font-size: clamp(3rem, 6vw, 5rem);
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.about-text-box p {
+    font-size: 1.2rem;
+    opacity: 0.7;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 50px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 40px;
+}
+
+.stat-item strong {
+    font-size: 3.5rem;
+    font-family: 'Playfair Display';
+    display: block;
+    color: var(--accent-color);
+}
+
+.stat-item p {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+/* --- Sección Portafolio (Grilla Pro) --- */
+.portfolio-v2 {
+    padding: 150px 10%;
+}
+
+.section-title {
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display';
+    font-size: clamp(3rem, 7vw, 5.5rem);
+}
+
+.portfolio-grid-v2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 60px;
+}
+
+.work-card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-img {
+    width: 100%;
+    height: 550px;
+    border-radius: var(--radius-lg);
+    position: relative;
+    transition: var(--transition-smooth);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.card-img span {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    font-size: 6rem;
+    font-weight: 900;
+    opacity: 0.08;
+    color: var(--text-color);
+}
+
+.card-info h3 {
+    font-family: 'Playfair Display';
+    font-size: 2.2rem;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.card-info p {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: 0.6;
+    margin-top: 10px;
+}
+
+.work-card:hover .card-img {
+    transform: translateY(-20px) scale(1.02);
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.1);
+}
+
+.work-card:hover h3 {
+    color: var(--accent-color);
+}
+
+/* --- CTA Final Gigante --- */
+.final-cta {
+    padding: 200px 10%;
+    text-align: center;
+    background-color: var(--text-color);
+    color: white;
+}
+
+.final-cta h2 {
+    font-family: 'Playfair Display';
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 0.9;
+    margin-bottom: 60px;
+}
+
+.btn-giant {
+    font-size: 2rem;
+    padding: 35px 100px;
+    background: var(--accent-color);
+    color: white;
+    border-radius: 100px;
+    text-decoration: none;
+    display: inline-block;
+    font-family: 'Playfair Display';
+    font-weight: 900;
+    transition: var(--transition-smooth);
+}
+
+.btn-giant:hover {
+    transform: scale(1.1);
+    background: white;
+    color: var(--text-color);
+}
+
+/* --- Ajustes Responsivos (Móvil) --- */
+@media (max-width: 1024px) {
+    .container-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+    
+    .img-wrapper {
+        height: 500px;
+    }
+    
+    .portfolio-grid-v2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .photo-overlay {
+        font-size: 2.5rem !important; /* Reducimos a la mitad para que quepa */
+        bottom: 20px !important;
+        left: 20px !important;
+        white-space: nowrap; /* Evita que se amontone si es corto */
+    }
+    
+    .img-wrapper {
+        height: 400px !important; /* Ajustamos la altura del cuadro de la foto en móvil */
+    }
+}
+    .header-container {
+        padding: 15px 25px;
+    }
+    
+    .nav-desktop a:not(.btn-header) {
+        display: none; /* Simplificar en móvil */
+    }
+    
+    .hero-v2 {
+        padding-top: 120px;
+        text-align: center;
+    }
+    
+    .hero-btns {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    h1 {
+        font-size: 3.5rem;
+    }
+    
+    .btn-giant {
+        padding: 25px 60px;
+        font-size: 1.5rem;
+    }
+}
+
+/* --- Animaciones de Entrada --- */
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* --- Diseño Pro del Scroll Indicator --- */
+.scroll-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-left: 20px; /* Separación del botón */
+}
+
+.scroll-text {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--text-color);
+    opacity: 0.6;
+}
+
+.scroll-line {
+    width: 2px;
+    height: 60px;
+    background: linear-gradient(to bottom, var(--accent-color), transparent);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animación de la línea que baja (Efecto gota) */
+.scroll-line::after {
+    content: '';
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--text-color);
+    animation: scroll-anim 2s infinite cubic-bezier(1, 0, 0, 1);
+}
+
+@keyframes scroll-anim {
+    0% { top: -100%; }
+    100% { top: 100%; }
+}
+
+/* Ajuste para que en celular no estorbe */
+@media (max-width: 768px) {
+    .hero-btns {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .scroll-wrapper {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+}

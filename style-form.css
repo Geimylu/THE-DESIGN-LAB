@@ -1,0 +1,422 @@
+/* =========================================
+   STYLE-FORM.CSS - VERSIÓN ULTRA-IMPORENTE
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
+
+:root {
+    --rosa-terracota: #B28471;
+    --azul-acero: #4682B4;
+    --negro-mate: #1a1a1a;
+    --crema-lujo: #FAF9F6;
+    --gris-fondo: #f2f0ed;
+    --shadow-premium: 0 40px 80px rgba(0,0,0,0.08);
+    --radius-apple: 35px; /* Bordes aún más suaves */
+}
+
+/* --- Reset Maestro de Alta Costura --- */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    background-color: var(--crema-lujo);
+    color: var(--negro-mate);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.1; /* Títulos más pegados para impacto visual */
+    overflow-x: hidden;
+}
+
+/* --- Secciones Gigantes (Una por pantalla) --- */
+.form-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 150px 10%; 
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.alt-bg { 
+    background-color: var(--gris-fondo); 
+}
+
+.content-wrapper {
+    width: 100%;
+    max-width: 1300px; /* Expandido para pantallas grandes */
+}
+
+.step-num {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--rosa-terracota);
+    letter-spacing: 10px; /* Letras muy separadas */
+    margin-bottom: 40px;
+    display: block;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(4rem, 10vw, 7.5rem); /* Títulos GIGANTES */
+    line-height: 0.85;
+    margin-bottom: 80px;
+    letter-spacing: -3px;
+}
+
+h2 i { 
+    font-weight: 400; 
+    font-style: italic; 
+    color: var(--rosa-terracota); 
+}
+
+/* --- Formulario de Escritura Imponente --- */
+.mega-input {
+    width: 100%;
+    border: none;
+    border-bottom: 5px solid var(--negro-mate); /* Línea muy gruesa */
+    background: transparent;
+    font-size: clamp(2rem, 5vw, 4rem); /* Texto masivo al escribir */
+    padding: 40px 0;
+    font-family: 'Playfair Display', serif;
+    outline: none;
+    transition: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    margin-bottom: 60px;
+}
+
+.mega-input:focus {
+    border-bottom-color: var(--rosa-terracota);
+    padding-left: 40px;
+}
+
+/* --- Visual Cards (Sin bolitas, Colores Dinámicos) --- */
+.visual-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 50px;
+    margin-top: 60px;
+}
+
+.visual-card input { display: none; }
+
+.card-design {
+    background: white;
+    padding: 80px 50px; /* Tarjetas muy espaciosas */
+    border-radius: var(--radius-apple);
+    transition: 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: var(--shadow-premium);
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.card-design h3 {
+    font-family: 'Playfair Display';
+    font-size: 3rem;
+    margin-bottom: 25px;
+}
+
+.card-design p {
+    font-size: 1.2rem;
+    opacity: 0.7;
+    line-height: 1.5;
+}
+
+/* Colores Dinámicos al seleccionar */
+.visual-card:nth-child(1) input:checked + .card-design { background: var(--negro-mate); color: white; }
+.visual-card:nth-child(2) input:checked + .card-design { background: var(--azul-acero); color: white; }
+.visual-card:nth-child(3) input:checked + .card-design { background: var(--rosa-terracota); color: white; }
+
+.visual-card input:checked + .card-design {
+    transform: translateY(-30px) scale(1.05);
+    box-shadow: 0 60px 100px rgba(0,0,0,0.15);
+}
+
+/* --- Laboratorio de Color (Círculos Masivos) --- */
+.palette-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 100px 0;
+    flex-wrap: wrap;
+}
+
+.color-circle-wrapper p {
+    margin-top: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+input[type="color"] {
+    -webkit-appearance: none;
+    border: none;
+    width: 180px; /* EL TAMAÑO MÁS GRANDE POSIBLE */
+    height: 180px;
+    cursor: pointer;
+    background: none;
+    transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+input[type="color"]::-webkit-color-swatch {
+    border-radius: 50%;
+    border: 10px solid white;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+
+input[type="color"]:hover { 
+    transform: scale(1.2) rotate(15deg); 
+}
+
+/* --- Rack de Fuentes (Aa) --- */
+.font-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.font-box {
+    background: white;
+    padding: 60px 30px;
+    border-radius: 25px;
+    text-align: center;
+    transition: 0.5s;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.font-box span {
+    font-size: 5rem; /* Aa imponente */
+    display: block;
+    margin-bottom: 20px;
+}
+
+.font-item input:checked + .font-box {
+    background: var(--negro-mate);
+    color: white;
+    transform: scale(1.15) translateY(-10px);
+}
+
+/* --- Estación de Archivos Gigante --- */
+.upload-box {
+    background: white;
+    border: 4px dashed var(--rosa-terracota);
+    border-radius: var(--radius-apple);
+    padding: 100px 50px;
+    text-align: center;
+    transition: 0.5s;
+    position: relative;
+    margin-top: 60px;
+}
+
+.upload-icon {
+    font-size: 6rem;
+    margin-bottom: 30px;
+}
+
+.btn-upload-custom {
+    display: inline-block;
+    padding: 25px 60px;
+    background: var(--negro-mate);
+    color: white;
+    border-radius: 100px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+/* --- Botón Final (El Gran Cierre) --- */
+.btn-final {
+    background: var(--negro-mate);
+    color: white;
+    padding: 45px 120px;
+    border: none;
+    border-radius: 200px;
+    font-size: 2.2rem;
+    font-family: 'Playfair Display';
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.6s;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.btn-final:hover {
+    background: var(--rosa-terracota);
+    transform: scale(1.1);
+    letter-spacing: 6px;
+}
+
+/* --- Animación de Scroll (Reveal) --- */
+.reveal { 
+    opacity: 0; 
+    transform: translateY(100px); 
+    transition: 1.8s cubic-bezier(0.16, 1, 0.3, 1); 
+}
+.reveal.active { 
+    opacity: 1; 
+    transform: translateY(0); 
+}
+/* --- Cards de Inversión Estilo Élite --- */
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); /* Más anchas */
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.price-card input { display: none; }
+
+.price-box {
+    background: white;
+    padding: 80px 50px;
+    border-radius: var(--radius-apple);
+    text-align: left; /* Alineado a la izquierda para estilo editorial */
+    transition: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: var(--shadow-premium);
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.plan-header h3 {
+    font-family: 'Playfair Display';
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.plan-header p {
+    font-size: 1.1rem;
+    color: var(--rosa-terracota);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.amount {
+    font-size: 6rem; /* Gigante */
+    font-weight: 900;
+    margin: 40px 0;
+    display: block;
+    font-family: 'Inter', sans-serif;
+}
+
+.plan-features {
+    list-style: none;
+    margin-top: 30px;
+}
+
+.plan-features li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+/* Efecto al seleccionar */
+.price-card input:checked + .price-box {
+    background: var(--negro-mate);
+    color: white;
+    transform: translateY(-20px) scale(1.02);
+}
+
+.price-card input:checked + .price-box .plan-features li {
+    opacity: 1;
+}
+
+.price-card input:checked + .price-box .amount {
+    color: var(--rosa-terracota);
+}
+@media (max-width: 768px) {
+    /* 1. Seguridad Global: Limpia el espacio blanco a la derecha */
+    html, body {
+        overflow-x: hidden !important;
+        position: relative;
+        width: 100%;
+    }
+
+    .content-wrapper {
+        width: 100% !important;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    /* 2. TÍTULOS: Con más espacio (aire) entre líneas como pediste */
+    h2 {
+        font-size: 2.3rem !important; 
+        line-height: 1.3 !important; /* Más espacio entre líneas para que no se junten */
+        margin-bottom: 35px;
+        overflow-wrap: break-word !important;
+    }
+
+    .form-section {
+        padding: 60px 20px !important;
+        display: block; 
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    /* 3. RESPUESTAS: Control total para que no se pasen de largo */
+    .mega-input {
+        font-size: 1.3rem !important;
+        padding: 15px 0;
+        margin-bottom: 30px;
+        width: 100% !important;
+        box-sizing: border-box;
+        
+        /* Reglas críticas para que el texto del cliente salte de línea */
+        white-space: pre-wrap !important; 
+        overflow-wrap: anywhere !important;
+        word-break: break-word !important;
+        display: block;
+    }
+
+    /* 4. Visual Cards y Price Cards: Ordenadas una debajo de otra */
+    .visual-grid, .price-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .card-design, .price-box {
+        padding: 35px 20px !important;
+        width: 100%;
+        box-sizing: border-box; 
+    }
+
+    /* 5. Círculos de colores: Cuadrícula ajustada */
+    .palette-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+        gap: 15px;
+        width: 100%;
+    }
+
+    input[type="color"] {
+        width: 65px !important;
+        height: 65px !important;
+    }
+
+    /* 6. Galería de fuentes: 2 columnas legibles */
+    .font-gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 15px;
+    }
+
+    .font-box {
+        padding: 35px 10px !important;
+    }
+
+    .font-box span {
+        font-size: 2.8rem !important;
+    }
+
+    /* 7. Botón final: Adaptado al ancho táctil del móvil */
+    .btn-final {
+        width: 100% !important;
+        padding: 22px !important;
+        font-size: 1.3rem !important;
+        margin-top: 25px;
+        box-sizing: border-box;
+    }
+}

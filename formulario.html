@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lab | Consultoría de Diseño de Élite</title>
+    <link rel="stylesheet" href="style-form.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Montserrat:wght@700&family=Syne:wght@800&family=Space+Grotesk:wght@700&family=Unbounded:wght@800&family=Cormorant+Garamond:ital,wght@1,700&family=Bebas+Neue&family=Libre+Baskerville&family=Poppins:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+
+    <form 
+  id="ultra-briefing" enctype="multipart/form-data">
+        
+        <section class="form-section reveal">
+            <div class="content-wrapper">
+                <span class="step-num">01 / 07</span>
+                <h2>Cuéntanos tu <br><i>visión maestra.</i></h2>
+                <div class="input-container">
+                    <input type="text" name="nombre_proyecto" class="mega-input" placeholder="Nombre de tu marca o proyecto..." required>
+                    
+                    <input type="email" name="email_cliente" class="mega-input" placeholder="Tu correo electrónico..." required>
+                    
+                    <input type="text" name="slogan" class="mega-input" placeholder="Slogan o frase de impacto (opcional)">
+                    
+                    <textarea name="publico_objetivo" class="mega-input" placeholder="¿A qué público te diriges? (Describe a tu cliente ideal)" rows="2"></textarea>
+                    
+                    <textarea name="valores_marca" class="mega-input" placeholder="¿Qué tres valores definen la esencia de tu negocio?" rows="2"></textarea>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section alt-bg reveal">
+            <div class="content-wrapper">
+                <span class="step-num">02 / 07</span>
+                <h2>¿Cuál es el norte de tu web?</h2>
+                <div class="visual-grid">
+                    <label class="visual-card">
+                        <input type="radio" name="objetivo" value="ventas">
+                        <div class="card-design">
+                            <h3>Ventas</h3>
+                            <p>Enfocada en conversiones, embudos y resultados comerciales directos.</p>
+                        </div>
+                    </label>
+                    <label class="visual-card">
+                        <input type="radio" name="objetivo" value="marca">
+                        <div class="card-design">
+                            <h3>Marca</h3>
+                            <p>Posicionamiento, autoridad visual y construcción de identidad pro.</p>
+                        </div>
+                    </label>
+                    <label class="visual-card">
+                        <input type="radio" name="objetivo" value="portafolio">
+                        <div class="card-design">
+                            <h3>Portafolio</h3>
+                            <p>Una vitrina de lujo para exhibir tus proyectos y talento creativo.</p>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section alt-bg reveal">
+            <div class="content-wrapper">
+                <span class="step-num">02 / 07</span>
+                <h2>¿Cuál es el norte de tu web?</h2>
+                <div class="visual-grid">
+                    <label class="visual-card">
+                        <input type="radio" name="objetivo" value="ventas">
+                        <div class="card-design">
+                            <h3>Ventas</h3>
+                            <p>Enfocada en conversiones, embudos y resultados comerciales directos.</p>
+                        </div>
+                    </label>
+                    <label class="visual-card">
+                        <input type="radio" name="objetivo" value="marca">
+                        <div class="card-design">
+                            <h3>Marca</h3>
+                            <p>Posicionamiento, autoridad visual y construcción de identidad pro.</p>
+                        </div>
+                    </label>
+                    <label class="visual-card">
+                        <input type="radio" name="objetivo" value="portafolio">
+                        <div class="card-design">
+                            <h3>Portafolio</h3>
+                            <p>Una vitrina de lujo para exhibir tus proyectos y talento creativo.</p>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section alt-bg reveal">
+            <div class="content-wrapper">
+                <span class="step-num">04 / 07</span>
+                <h2>Tu identidad cromática.</h2>
+                <p style="margin-bottom: 40px; font-size: 1.2rem; opacity: 0.7;">Selecciona los 5 tonos maestros de tu paleta.</p>
+                <div class="palette-container">
+                    <div class="color-circle-wrapper">
+                        <input type="color" name="color_principal" value="#B28471">
+                        <p>Principal</p>
+                    </div>
+                    <div class="color-circle-wrapper">
+                        <input type="color" name="color_secundario" value="#4682B4">
+                        <p>Secundario</p>
+                    </div>
+                    <div class="color-circle-wrapper">
+                        <input type="color" name="color_fondo" value="#FAF9F6">
+                        <p>Fondo</p>
+                    </div>
+                    <div class="color-circle-wrapper">
+                        <input type="color" name="color_texto" value="#2D2D2D">
+                        <p>Texto</p>
+                    </div>
+                    <div class="color-circle-wrapper">
+                        <input type="color" name="color_acento" value="#E5D3C0">
+                        <p>Acento</p>
+                    </div>
+                </div>
+                <input type="text" name="codigos_hex_manual" class="mega-input" placeholder="O pega tus códigos HEX (Ej: #FFF, #000, #B28471)">
+            </div>
+        </section>
+
+        <section class="form-section reveal">
+            <div class="content-wrapper">
+                <span class="step-num">05 / 07</span>
+                <h2>Voz Tipográfica.</h2>
+                <div class="font-gallery">
+                    <label class="font-item">
+                        <input type="radio" name="tipografia_base" value="Playfair">
+                        <div class="font-box" style="font-family: 'Playfair Display'">
+                            <span>Aa</span><p>Playfair</p>
+                        </div>
+                    </label>
+                    <label class="font-item">
+                        <input type="radio" name="tipografia_base" value="Inter">
+                        <div class="font-box" style="font-family: 'Inter'">
+                            <span>Aa</span><p>Inter</p>
+                        </div>
+                    </label>
+                    <label class="font-item">
+                        <input type="radio" name="tipografia_base" value="Syne">
+                        <div class="font-box" style="font-family: 'Syne'">
+                            <span>Aa</span><p>Syne</p>
+                        </div>
+                    </label>
+                    <label class="font-item">
+                        <input type="radio" name="tipografia_base" value="Space">
+                        <div class="font-box" style="font-family: 'Space Grotesk'">
+                            <span>Aa</span><p>Space</p>
+                        </div>
+                    </label>
+                    <label class="font-item">
+                        <input type="radio" name="tipografia_base" value="Unbounded">
+                        <div class="font-box" style="font-family: 'Unbounded'">
+                            <span>Aa</span><p>Unbound</p>
+                        </div>
+                    </label>
+                    <label class="font-item">
+                        <input type="radio" name="tipografia_base" value="Cormorant">
+                        <div class="font-box" style="font-family: 'Cormorant Garamond'">
+                            <span>Aa</span><p>Cormorant</p>
+                        </div>
+                    </label>
+                </div>
+                <input type="text" name="fuente_personalizada" class="mega-input" style="font-size: 1.5rem; margin-top: 60px;" placeholder="¿Buscas una Google Font específica? Escríbela aquí...">
+            </div>
+        </section>
+
+        <section class="form-section alt-bg reveal">
+            <div class="content-wrapper">
+                <span class="step-num">06 / 07</span>
+                <h2>Inversión del Proyecto.</h2>
+                
+                <div class="price-grid">
+                    <label class="price-card">
+                        <input type="radio" name="plan_seleccionado" value="basico">
+                        <div class="price-box">
+                            <div class="plan-header">
+                                <h3>Básico</h3>
+                                <p>Landing Page de Alto Impacto</p>
+                            </div>
+                            <span class="amount">$80</span>
+                            <ul class="plan-features">
+                                <li>✓ Diseño de una sola sección extendida</li>
+                                <li>✓ Optimización para dispositivos móviles</li>
+                                <li>✓ Configuración de dominio y hosting</li>
+                                <li>✓ Entrega Express (7-10 días)</li>
+                            </ul>
+                        </div>
+                    </label>
+
+                    <label class="price-card">
+                        <input type="radio" name="plan_seleccionado" value="pro">
+                        <div class="price-box">
+                            <div class="plan-header">
+                                <h3>Pro</h3>
+                                <p>Sitio Web Multi-sección Completo</p>
+                            </div>
+                            <span class="amount">$100</span>
+                            <ul class="plan-features">
+                                <li>✓ Hasta 5 secciones personalizadas</li>
+                                <li>✓ Formulario de consultoría avanzado</li>
+                                <li>✓ Integración de redes y WhatsApp</li>
+                                <li>✓ Diseño SEO para buscadores</li>
+                            </ul>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="upload-container">
+                    <div class="upload-box">
+                        <div class="upload-icon">📁</div>
+                        <h3>Estación de Archivos</h3>
+                        <p>Arrastra aquí tus logos, moodboards o referencias visuales</p>
+                        <input type="file" name="archivos_adjuntos" id="file-upload" multiple class="file-input-hidden">
+                        <label for="file-upload" class="btn-upload-custom">Seleccionar Archivos</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section reveal">
+            <div class="content-wrapper" style="text-align: center;">
+                <span class="step-num">07 / 07</span>
+                <h2>¿Todo listo para el despegue?</h2>
+                <p style="margin-bottom: 60px; font-size: 1.2rem; opacity: 0.7;">
+                    Analizaremos tu briefing y nos pondremos en contacto contigo en menos de 24 horas para dar vida a tu proyecto.
+                </p>
+                
+                <button type="submit" class="btn-final">Enviar Propuesta de Diseño ✨</button>
+            </div>
+        </section>
+
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
